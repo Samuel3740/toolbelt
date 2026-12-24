@@ -1,0 +1,2 @@
+{ "name": "toolbelt", "description": "Personal Claude Code plugin marketplace", "owner": { "name": "toolbelt" },
+  "plugins": [ { "name": "session-manager", "source": "./session-manager", "description": "/sessions: list, resume and delete sessions" } ] }
